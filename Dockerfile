@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 ENV PORT 9618
 
 RUN apk add ca-certificates curl --no-cache
